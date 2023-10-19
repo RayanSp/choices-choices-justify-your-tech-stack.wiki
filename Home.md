@@ -1,17 +1,17 @@
-## Tech-stack
+### Tech-stack
 De tech-stack die ik heb gekozen bestaat uit Astro als framework en datocms als headless cms. Voor astro heb ik gekeken naar de user-experience en de developer-experience. 
 
 
 ## user-experience 
-Server-side-rendering
+**Server-side-rendering**
 
 
 ## developer-experience 
-Content-focused 
+**Content-focused 
 
-Troubleshooting (debuging)
+**Troubleshooting (debuging)
 
-Routing
+**Routing
 
 
 

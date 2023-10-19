@@ -3,7 +3,7 @@ De tech-stack die ik heb gekozen bestaat uit Astro als framework en datocms als 
 
 
 ## user-experience 
-**Server-side-rendering ~**
+**Server-side-rendering~**
 Astro maakt gebruik van server-side-rendering. SSR zorgt ervoor dat pagina's worden geladen, voordat deze naar naar de browser wordt verzonden. Voor de gebruiker wordt de pagina dus veel sneller geladen, daar staat astro ook bekend om, de snelle laadtijden. 
 
 **Fast by default ~**

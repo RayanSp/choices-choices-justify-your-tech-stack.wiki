@@ -5,6 +5,8 @@ De tech-stack die ik heb gekozen bestaat uit Astro als framework en datocms als 
 ## user-experience 
 **Server-side-rendering**
 
+**Fast by default**
+
 
 ## developer-experience 
 **Content-focused** 

@@ -7,11 +7,11 @@ De tech-stack die ik heb gekozen bestaat uit Astro als framework en datocms als 
 
 
 ## developer-experience 
-**Content-focused 
+**Content-focused** 
 
-**Troubleshooting (debuging)
+**Troubleshooting (debuging)**
 
-**Routing
+**Routing**
 
 
 

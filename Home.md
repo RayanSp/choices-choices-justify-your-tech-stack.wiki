@@ -59,7 +59,7 @@ Het is mogelijk om voorbeeldweergave van de inhoud te bekijken, zonder te public
 
 ## Presentatie
 
-Woensdag 1 november heb ik een presentatie gegeven over mijn tech-stack. Hier heb ik uitgelegd hoe ik mijn tech-stack heb gekozen, verder heb ik aan de hand van mijn onderzoek gesproken over de UX, DX en de CMX. 
+Woensdag 1 november heb ik een presentatie gegeven over mijn tech-stack. Hier heb ik uitgelegd hoe ik mijn tech-stack heb gekozen, verder heb ik aan de hand van mijn onderzoek gesproken over de UX, DX en de CX. 
 
 Link presentatie:
 https://docs.google.com/presentation/d/18Vch-ENI-P0u6Lizg6BXHDOnY7Zyfr31hSueT2uKb9A/edit#slide=id.p 
